@@ -1,13 +1,13 @@
 {
   "files": {
     "main.css": "/AURA_MVP/static/css/main.2b58727f.css",
-    "main.js": "/AURA_MVP/static/js/main.05c2a314.js",
+    "main.js": "/AURA_MVP/static/js/main.bb05c47f.js",
     "index.html": "/AURA_MVP/index.html",
     "main.2b58727f.css.map": "/AURA_MVP/static/css/main.2b58727f.css.map",
-    "main.05c2a314.js.map": "/AURA_MVP/static/js/main.05c2a314.js.map"
+    "main.bb05c47f.js.map": "/AURA_MVP/static/js/main.bb05c47f.js.map"
   },
   "entrypoints": [
     "static/css/main.2b58727f.css",
-    "static/js/main.05c2a314.js"
+    "static/js/main.bb05c47f.js"
   ]
 }
