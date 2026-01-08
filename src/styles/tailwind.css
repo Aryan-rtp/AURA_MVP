@@ -1,0 +1,345 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Primary Colors */
+    --color-primary: #20B2AA; /* teal-500 - Medical teal conveying trust and precision */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #4A90E2; /* blue-500 - Professional blue for secondary actions */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #28A745; /* green-600 - Stable patient status and positive indicators */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Background Colors */
+    --color-background: #F8F9FA; /* gray-50 - Clean clinical canvas reducing eye strain */
+    --color-foreground: #212529; /* gray-900 - Primary text color */
+    
+    /* Surface Colors */
+    --color-card: #FFFFFF; /* white - Card backgrounds for data clarity */
+    --color-card-foreground: #495057; /* gray-700 - On-surface text */
+    
+    --color-popover: #FFFFFF; /* white */
+    --color-popover-foreground: #495057; /* gray-700 */
+    
+    /* Muted Colors */
+    --color-muted: #E9ECEF; /* gray-200 */
+    --color-muted-foreground: #6C757D; /* gray-600 - Supporting information hierarchy */
+    
+    /* Border & Input */
+    --color-border: rgba(0, 0, 0, 0.1); /* gray-300 with opacity */
+    --color-input: #FFFFFF; /* white */
+    --color-ring: #20B2AA; /* teal-500 - Focus ring color */
+    
+    /* Status Colors */
+    --color-success: #28A745; /* green-600 - Stable vital signs and positive outcomes */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    --color-warning: #FD7E14; /* orange-500 - Monitoring status requiring attention */
+    --color-warning-foreground: #FFFFFF; /* white */
+    
+    --color-error: #DC3545; /* red-600 - Critical alerts and emergency status */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    --color-destructive: #DC3545; /* red-600 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+    
+    /* Radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 12px;
+    --radius-xl: 16px;
+  }
+
+  .dark {
+    /* Primary Colors */
+    --color-primary: #20B2AA; /* teal-500 */
+    --color-primary-foreground: #FFFFFF; /* white */
+    
+    /* Secondary Colors */
+    --color-secondary: #4A90E2; /* blue-500 */
+    --color-secondary-foreground: #FFFFFF; /* white */
+    
+    /* Accent Colors */
+    --color-accent: #28A745; /* green-600 */
+    --color-accent-foreground: #FFFFFF; /* white */
+    
+    /* Background Colors */
+    --color-background: #0F1419; /* gray-950 - Surface elevation base */
+    --color-foreground: rgba(255, 255, 255, 0.9); /* white with 90% opacity */
+    
+    /* Surface Colors */
+    --color-card: #1A1F24; /* gray-900 - Elevated surface */
+    --color-card-foreground: rgba(255, 255, 255, 0.9); /* white with 90% opacity */
+    
+    --color-popover: #1A1F24; /* gray-900 */
+    --color-popover-foreground: rgba(255, 255, 255, 0.9); /* white with 90% opacity */
+    
+    /* Muted Colors */
+    --color-muted: #252A2F; /* gray-800 */
+    --color-muted-foreground: rgba(255, 255, 255, 0.6); /* white with 60% opacity */
+    
+    /* Border & Input */
+    --color-border: rgba(255, 255, 255, 0.1); /* white with opacity */
+    --color-input: #1A1F24; /* gray-900 */
+    --color-ring: rgba(32, 178, 170, 0.2); /* teal with glow effect */
+    
+    /* Status Colors - Adjusted for dark mode */
+    --color-success: #28A745; /* green-600 */
+    --color-success-foreground: #FFFFFF; /* white */
+    
+    --color-warning: #FD7E14; /* orange-500 */
+    --color-warning-foreground: #FFFFFF; /* white */
+    
+    --color-error: #DC3545; /* red-600 */
+    --color-error-foreground: #FFFFFF; /* white */
+    
+    --color-destructive: #DC3545; /* red-600 */
+    --color-destructive-foreground: #FFFFFF; /* white */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Source Sans Pro', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-size: 2rem;
+    line-height: 1.25;
+    font-weight: 600;
+  }
+
+  h3 {
+    font-size: 1.5rem;
+    line-height: 1.3;
+    font-weight: 600;
+  }
+
+  h4 {
+    font-size: 1.25rem;
+    line-height: 1.4;
+    font-weight: 500;
+  }
+
+  h5 {
+    font-size: 1.125rem;
+    line-height: 1.5;
+    font-weight: 500;
+  }
+
+  .caption {
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 0.875rem;
+    line-height: 1.4;
+  }
+
+  .data-text {
+    font-family: 'JetBrains Mono', 'Courier New', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  @media (max-width: 768px) {
+    body {
+      font-size: 15px;
+    }
+  }
+}
+
+@layer components {
+  .tab-navigation {
+    @apply sticky top-0 z-[100] bg-card border-b border-border;
+    height: 64px;
+    padding: 0 16px;
+  }
+
+  .tab-navigation-container {
+    @apply flex items-center h-full max-w-7xl mx-auto;
+  }
+
+  .tab-list {
+    @apply flex items-center gap-2;
+  }
+
+  .tab-item {
+    @apply relative flex items-center gap-2 px-6 py-4 text-sm font-medium text-muted-foreground transition-all duration-200 ease-out cursor-pointer;
+    @apply hover:text-foreground hover:-translate-y-0.5;
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+    min-height: 48px;
+  }
+
+  .tab-item.active {
+    @apply text-primary;
+  }
+
+  .tab-item.active::after {
+    content: '';
+    @apply absolute bottom-0 left-0 right-0 h-0.5 bg-primary;
+    animation: slideIn 200ms ease-out;
+  }
+
+  @keyframes slideIn {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .alert-badge {
+    @apply inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-medium text-white bg-error rounded-full;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  .alert-badge.new {
+    animation: pulse 1s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.7;
+    }
+  }
+
+  .connection-status {
+    @apply flex items-center gap-2 px-3 py-2 text-sm font-medium rounded-md transition-all duration-200;
+  }
+
+  .connection-indicator {
+    @apply w-2 h-2 rounded-full;
+  }
+
+  .connection-indicator.connected {
+    @apply bg-success;
+    box-shadow: 0 0 8px rgba(40, 167, 69, 0.4);
+  }
+
+  .connection-indicator.degraded {
+    @apply bg-warning;
+    box-shadow: 0 0 8px rgba(253, 126, 20, 0.4);
+  }
+
+  .connection-indicator.disconnected {
+    @apply bg-error;
+    box-shadow: 0 0 8px rgba(220, 53, 69, 0.4);
+  }
+.patient-context  {
+    @apply flex items-center gap-3 px-4 py-2 bg-muted rounded-lg cursor-pointer transition-all duration-200;
+    @apply hover:shadow-sm;
+  }
+
+  .patient-initials {
+    @apply flex items-center justify-center w-10 h-10 text-sm font-semibold text-primary-foreground bg-primary rounded-full;
+  }
+
+  .patient-info {
+    @apply flex flex-col;
+  }
+
+  .patient-name {
+    @apply text-sm font-semibold text-foreground;
+  }
+
+  .patient-details {
+    @apply text-xs text-muted-foreground data-text;
+  }
+
+  @media (max-width: 768px) {
+    .tab-navigation {
+      @apply fixed bottom-0 left-0 right-0 top-auto border-t border-b-0;
+      height: 64px;
+      padding: 0 8px;
+    }
+
+    .tab-list {
+      @apply justify-around w-full;
+    }
+
+    .tab-item {
+      @apply flex-col gap-1 px-3 py-2;
+      min-width: 64px;
+    }
+
+    .tab-item.active::after {
+      @apply top-0 bottom-auto;
+    }
+
+    .patient-context {
+      @apply px-2 py-1;
+    }
+
+    .patient-info {
+      @apply hidden;
+    }
+  }
+
+  @media (min-width: 769px) and (max-width: 1024px) {
+    .tab-item {
+      @apply px-4;
+      min-height: 48px;
+    }
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .smooth-scroll {
+    scroll-behavior: smooth;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2;
+  }
+
+  .transition-smooth {
+    transition: all 250ms ease-out;
+  }
+
+  .transition-fast {
+    transition: all 150ms ease-out;
+  }
+
+  .shadow-clinical {
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  }
+
+  .shadow-clinical-md {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  }
+
+  .shadow-clinical-lg {
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  }
+}
